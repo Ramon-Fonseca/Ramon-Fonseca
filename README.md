@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://i.ibb.co/XXXXXX/YOUR-CHOSEN-FALLOUT-IMAGE.jpg" width="100%" alt="Retrofuturista Fallout Banner">
-</p>
-
 
 # 👋 Olá, eu sou Ramon Costa .
 
