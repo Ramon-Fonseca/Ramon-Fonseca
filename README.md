@@ -2,8 +2,8 @@
 # 👋 Olá, eu sou Ramon Costa .
 
 💻 Sou apaixonado por tecnologia e atualmente atuo na área de Infraestrutura de TI.  
-🚀 Busco sempre aprender mais sobre Desenvolvimento de Software Back End.  
-📚 No momento estou estudando C#, SQL Serve, Azure.
+🚀 Busco sempre aprender mais sobre Desenvolvimento de Software Back End e Dados.  
+📚 No momento estou estudando C#, SQL Serve, Azure, .
 
 ---
 
