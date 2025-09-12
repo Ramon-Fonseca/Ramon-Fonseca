@@ -32,7 +32,7 @@
   <img src="https://github-readme-stats.vercel.app/api?username=Ramon-Fonseca&show_icons=true&theme=radical" alt="GitHub Stats"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramon-Fonseca&layout=compact&theme=radical" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramon-Fonseca&layout=compact&theme=radical" alt="Tecnologias mais utilizadas"/>
 </p>
 
 <h3 align="center">⭐ Se curtir algum dos meus repositórios, deixe uma estrela! ⭐</h3>
