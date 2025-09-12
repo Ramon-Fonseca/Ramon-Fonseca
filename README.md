@@ -28,10 +28,10 @@
 ---
 
 ## 📊 Estatísticas do GitHub
-<p align="center">
+<p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=Ramon-Fonseca&show_icons=true&theme=radical" alt="GitHub Stats"/>
 </p>
-<p align="center">
+<p align="right">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramon-Fonseca&layout=compact&theme=radical" alt="Tecnologias mais utilizadas"/>
 </p>
 
