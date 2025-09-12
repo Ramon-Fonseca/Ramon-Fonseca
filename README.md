@@ -1,9 +1,6 @@
-<h1 align="center">⚡👾 Bem-vindo ao meu universo retrofuturista 👾⚡</h1>
-
 <p align="center">
-  <img src="https://media.giphy.com/media/l3vR0M5HxQvAg7YRO/giphy.gif" width="600" alt="Neon City">
+  <img src="https://i.ibb.co/XXXXXX/YOUR-CHOSEN-FALLOUT-IMAGE.jpg" width="100%" alt="Retrofuturista Fallout Banner">
 </p>
-
 
 
 # 👋 Olá, eu sou Ramon Costa .
@@ -32,22 +29,14 @@
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
 </p>
 
-*(adicione mais badges de acordo com suas habilidades, tem vários no [Shields.io](https://shields.io/))*  
-
 ---
 
-## 🌌 Estatísticas do GitHub
+## 📊 Estatísticas do GitHub
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=synthwave" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Ramon-Fonseca&show_icons=true&theme=radical" alt="GitHub Stats"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramon-Fonseca&layout=compact&theme=radical" alt="Top Languages"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=synthwave" alt="Top Langs"/>
-</p>
-
----
-<p align="center">
-  <img src="https://media.giphy.com/media/3o7btXJQm5DD8K0a7e/giphy.gif" width="500" alt="Synthwave Vibes">
-</p>
-
-<h3 align="center">⭐ Se curtir algum dos meus repositórios, deixe uma estrela e entre nessa viagem retrofuturista comigo! ⭐</h3>
+<h3 align="center">⭐ Se curtir algum dos meus repositórios, deixe uma estrela! ⭐</h3>
