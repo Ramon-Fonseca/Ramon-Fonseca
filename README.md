@@ -1,8 +1,8 @@
 # 👋 Olá, eu sou Ramon Fonseca .
 
-💻 Sou apaixonado por tecnologia e atualmente atuo na área de Infraestrutura de TI.  
+💻 Sou apaixonado por tecnologia e atualmente atuo na área de Infraestrutura de TI em transição de carreira para Desenvolvimento.  
 🚀 Busco sempre aprender mais sobre Desenvolvimento de Software Back End e Dados.  
-📚 No momento estou estudando C#, SQL Serve, Azure, .
+📚 No momento estou estudando C#, SQL Serve, Azure, Ci/CD, Docker.
 
 ---
 
